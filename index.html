@@ -1,0 +1,434 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2022.44">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+    span.s1 {font: 12.0px 'Apple Color Emoji'}
+    span.s2 {font: 12.0px 'Zapf Dingbats'}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="es"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Presentación Interactiva: Plan de Reestructuración Integral&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Inter', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow: hidden; /* Evita el scroll de la página principal */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.slide {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: opacity 0.8s ease-in-out;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>opacity: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow-y: auto; /* Permite scroll dentro de la diapositiva si el contenido es largo */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.slide.active {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex; /* Usamos flex para centrar contenido */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>opacity: 1;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>z-index: 10;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.slide-content {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 1200px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 90%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: auto;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Animación para elementos que aparecen */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes fadeIn {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>from { opacity: 0; transform: translateY(20px); }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>to { opacity: 1; transform: translateY(0); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.fade-in {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: fadeIn 0.8s ease-in-out forwards;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.fade-in-delay-1 { animation-delay: 0.2s; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.fade-in-delay-2 { animation-delay: 0.4s; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.fade-in-delay-3 { animation-delay: 0.6s; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.fade-in-delay-4 { animation-delay: 0.8s; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body class="bg-gray-900 text-white"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Contenedor de Diapositivas --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;main id="presentation-container"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Diapositiva 1: Título --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section class="slide active items-center justify-center text-center bg-gradient-to-br from-gray-900 to-blue-900"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="slide-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h1 class="text-4xl md:text-6xl font-black uppercase tracking-wider fade-in"&gt;Plan de Reestructuración Integral&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-xl md:text-3xl text-blue-300 mt-4 fade-in fade-in-delay-1"&gt;Transformando la Construcción del Futuro&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="mt-12 text-lg text-gray-400 fade-in fade-in-delay-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p&gt;Preparado para: [Nombre de la Empresa Constructora]&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p&gt;Por: &lt;span class="font-bold text-white"&gt;ADMINISTRACIÓN EMPRESAS CJT&lt;/span&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Diapositiva 2: Visión y Objetivos --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section class="slide items-center justify-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="slide-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl md:text-5xl font-bold text-center mb-12 fade-in"&gt;Visión y Objetivos Estratégicos&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-gray-800 p-8 rounded-xl shadow-2xl mb-12 fade-in fade-in-delay-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-xl font-bold text-blue-300 mb-2"&gt;Nuestra Visión 2026&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-2xl md:text-3xl italic"&gt;"Ser la constructora líder en el desarrollo inmobiliario sustentable, reconocida por su innovación, eficiencia digital y compromiso con la calidad."&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid md:grid-cols-3 gap-8 text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-gray-800 p-6 rounded-lg shadow-lg fade-in fade-in-delay-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-5xl"&gt;<span class="s1">🏗️</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h4 class="text-xl font-bold mt-4"&gt;Incursión en Obra Privada&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-400 mt-2"&gt;Posicionarnos en el mercado de desarrollo inmobiliario, diversificando nuestro portafolio.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-gray-800 p-6 rounded-lg shadow-lg fade-in fade-in-delay-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-5xl"&gt;<span class="s1">🌱</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h4 class="text-xl font-bold mt-4"&gt;Liderazgo en Sustentabilidad&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-400 mt-2"&gt;Convertirnos en un referente de la construcción ecológica, integrando sus principios en cada proyecto.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-gray-800 p-6 rounded-lg shadow-lg fade-in fade-in-delay-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-5xl"&gt;<span class="s1">🤖</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h4 class="text-xl font-bold mt-4"&gt;Modernización Digital&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-400 mt-2"&gt;Optimizar la operación con IA y Google Workspace para máxima eficiencia y colaboración.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Diapositiva 3: Diagnóstico --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section class="slide items-center justify-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="slide-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl md:text-5xl font-bold text-center mb-12 fade-in"&gt;Diagnóstico Actual y Oportunidad&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid md:grid-cols-2 gap-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-green-900/50 p-8 rounded-lg border border-green-500 fade-in fade-in-delay-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-2xl font-bold text-green-300 mb-4"&gt;<span class="s1">✅</span> Fortalezas&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="list-disc list-inside space-y-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Experiencia y reputación en obra pública.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Equipo técnico de alta capacidad y maquinaria propia.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Solidez financiera histórica.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-yellow-900/50 p-8 rounded-lg border border-yellow-500 fade-in fade-in-delay-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-2xl font-bold text-yellow-300 mb-4"&gt;<span class="s1">⚠️</span> Áreas de Oportunidad&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="list-disc list-inside space-y-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Procesos administrativos y de gestión tradicionales.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Nula presencia en el mercado de obra privada.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Falta de enfoque estratégico en sustentabilidad.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Uso básico de herramientas digitales.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="mt-12 bg-gray-800 p-8 rounded-xl text-center fade-in fade-in-delay-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-2xl font-bold text-blue-300"&gt;La Oportunidad Estratégica&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-xl mt-2"&gt;El mercado demanda desarrollos más eficientes, tecnológicos y responsables. &lt;br class="hidden md:block"&gt;&lt;strong&gt;Esta reestructuración nos posiciona para capitalizar esa demanda.&lt;/strong&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Diapositiva 4: Pilares --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section class="slide items-center justify-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="slide-content text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl md:text-5xl font-bold mb-12 fade-in"&gt;Los 4 Pilares de la Transformación&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid md:grid-cols-4 gap-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-gray-800 p-6 rounded-lg shadow-xl border-t-4 border-blue-500 fade-in fade-in-delay-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-xl font-bold text-blue-300"&gt;Pilar 1&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="mt-2 text-lg font-bold"&gt;Reingeniería Organizacional y Financiera&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-sm text-gray-400 mt-1 italic"&gt;La nueva estructura para los nuevos mercados.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-gray-800 p-6 rounded-lg shadow-xl border-t-4 border-green-500 fade-in fade-in-delay-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-xl font-bold text-green-300"&gt;Pilar 2&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="mt-2 text-lg font-bold"&gt;Desarrollo de Negocio y Marketing&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-sm text-gray-400 mt-1 italic"&gt;La estrategia para conquistar el sector privado.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-gray-800 p-6 rounded-lg shadow-xl border-t-4 border-yellow-500 fade-in fade-in-delay-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-xl font-bold text-yellow-300"&gt;Pilar 3&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="mt-2 text-lg font-bold"&gt;Operaciones Sustentables y de Calidad&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-sm text-gray-400 mt-1 italic"&gt;La metodología para construir un futuro verde.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-gray-800 p-6 rounded-lg shadow-xl border-t-4 border-red-500 fade-in fade-in-delay-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-xl font-bold text-red-300"&gt;Pilar 4&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="mt-2 text-lg font-bold"&gt;Transformación Digital (IA + Colaboración)&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-sm text-gray-400 mt-1 italic"&gt;El motor que impulsa la eficiencia y la innovación.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Diapositiva 5: Pilar 1 Detalle --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section class="slide items-center justify-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="slide-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-2xl md:text-4xl font-bold text-blue-300 mb-2 fade-in"&gt;Pilar 1: Reingeniería Organizacional y Financiera&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-xl mb-8 text-gray-300 fade-in fade-in-delay-1"&gt;Adaptar nuestra estructura interna y financiera para el dinamismo del sector inmobiliario.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;ul class="space-y-4 text-lg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li class="bg-gray-800 p-4 rounded-lg flex items-start gap-4 fade-in fade-in-delay-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-blue-400 font-bold text-2xl"&gt;<span class="s2">➔</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;&lt;strong&gt;Creación de Unidad de Negocio de Obra Privada:&lt;/strong&gt; Con un líder y equipo dedicados.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li class="bg-gray-800 p-4 rounded-lg flex items-start gap-4 fade-in fade-in-delay-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-blue-400 font-bold text-2xl"&gt;<span class="s2">➔</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;&lt;strong&gt;Contratación de Perfiles Estratégicos:&lt;/strong&gt; Especialistas en ventas inmobiliarias, finanzas y marketing.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li class="bg-gray-800 p-4 rounded-lg flex items-start gap-4 fade-in fade-in-delay-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-blue-400 font-bold text-2xl"&gt;<span class="s2">➔</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;&lt;strong&gt;Adaptación del Modelo Financiero:&lt;/strong&gt; Implementar análisis de viabilidad, ROI y apalancamiento para desarrollos.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Diapositiva 6: Pilar 2 Detalle --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section class="slide items-center justify-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="slide-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-2xl md:text-4xl font-bold text-green-300 mb-2 fade-in"&gt;Pilar 2: Desarrollo de Negocio y Marketing&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-xl mb-8 text-gray-300 fade-in fade-in-delay-1"&gt;Construir una marca fuerte y un flujo constante de oportunidades en el mercado privado.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;ul class="space-y-4 text-lg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li class="bg-gray-800 p-4 rounded-lg flex items-start gap-4 fade-in fade-in-delay-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-green-400 font-bold text-2xl"&gt;<span class="s2">➔</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;&lt;strong&gt;Rebranding:&lt;/strong&gt; Modernizar nuestra imagen para comunicar innovación y sustentabilidad.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li class="bg-gray-800 p-4 rounded-lg flex items-start gap-4 fade-in fade-in-delay-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-green-400 font-bold text-2xl"&gt;<span class="s2">➔</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;&lt;strong&gt;Lanzamiento de Estrategia Digital:&lt;/strong&gt; Nueva web, marketing de contenidos y redes sociales.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li class="bg-gray-800 p-4 rounded-lg flex items-start gap-4 fade-in fade-in-delay-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-green-400 font-bold text-2xl"&gt;<span class="s2">➔</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;&lt;strong&gt;Creación de Red de Alianzas:&lt;/strong&gt; Con arquitectos, brokers inmobiliarios y fondos de inversión.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Diapositiva 7: Pilar 3 Detalle --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section class="slide items-center justify-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="slide-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-2xl md:text-4xl font-bold text-yellow-300 mb-2 fade-in"&gt;Pilar 3: Operaciones Sustentables y de Calidad&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-xl mb-8 text-gray-300 fade-in fade-in-delay-1"&gt;Integrar la sustentabilidad como un diferenciador clave y un estándar de calidad.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;ul class="space-y-4 text-lg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li class="bg-gray-800 p-4 rounded-lg flex items-start gap-4 fade-in fade-in-delay-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-yellow-400 font-bold text-2xl"&gt;<span class="s2">➔</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;&lt;strong&gt;Plan de Certificaciones:&lt;/strong&gt; Trazar ruta para obtener sellos como LEED o EDGE.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li class="bg-gray-800 p-4 rounded-lg flex items-start gap-4 fade-in fade-in-delay-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-yellow-400 font-bold text-2xl"&gt;<span class="s2">➔</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;&lt;strong&gt;Cadena de Suministro Verde:&lt;/strong&gt; Homologar proveedores de materiales ecológicos.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li class="bg-gray-800 p-4 rounded-lg flex items-start gap-4 fade-in fade-in-delay-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-yellow-400 font-bold text-2xl"&gt;<span class="s2">➔</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;&lt;strong&gt;Manual de Construcción Sustentable:&lt;/strong&gt; Estandarizar gestión de residuos, eficiencia energética y uso del agua.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Diapositiva 8: Pilar 4 Detalle --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section class="slide items-center justify-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="slide-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-2xl md:text-4xl font-bold text-red-300 mb-2 fade-in"&gt;Pilar 4: Transformación Digital (IA + Google Workspace)&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-xl mb-8 text-gray-300 fade-in fade-in-delay-1"&gt;Usar la tecnología como acelerador de la eficiencia, colaboración e inteligencia de negocio.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid md:grid-cols-2 gap-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-gray-800 p-6 rounded-lg fade-in fade-in-delay-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-xl font-bold mb-3"&gt;Google Workspace (Avanzado)&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="list-disc list-inside space-y-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;&lt;strong&gt;Automatización:&lt;/strong&gt; Usar Apps Script para automatizar reportes y flujos.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;&lt;strong&gt;Colaboración:&lt;/strong&gt; Crear portales de proyectos en Google Sites.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;&lt;strong&gt;Inteligencia de Datos:&lt;/strong&gt; Dashboards en Looker Studio.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-gray-800 p-6 rounded-lg fade-in fade-in-delay-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-xl font-bold mb-3"&gt;Inteligencia Artificial (IA) Aplicada&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="list-disc list-inside space-y-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;&lt;strong&gt;IA Generativa:&lt;/strong&gt; Asistente para propuestas e informes.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;&lt;strong&gt;IA Predictiva (Fase 2):&lt;/strong&gt; Para análisis de viabilidad y predicción de costos.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Diapositiva 9: Hoja de Ruta --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section class="slide items-center justify-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="slide-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl md:text-5xl font-bold text-center mb-12 fade-in"&gt;Hoja de Ruta de Implementación&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="relative border-l-4 border-blue-500 ml-4 md:ml-0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Fase 1 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="mb-10 ml-8 fade-in fade-in-delay-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute -left-4 mt-1.5 w-8 h-8 bg-blue-500 rounded-full border-4 border-gray-900"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-2xl font-bold text-blue-300"&gt;Fase 1: Planificación y Cimientos &lt;span class="text-lg font-normal text-gray-400"&gt;(Meses 1-3)&lt;/span&gt;&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="mt-2"&gt;Aprobación del plan, creación de estructura, selección de personal y herramientas.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Fase 2 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="mb-10 ml-8 fade-in fade-in-delay-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute -left-4 mt-1.5 w-8 h-8 bg-blue-500 rounded-full border-4 border-gray-900"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-2xl font-bold text-blue-300"&gt;Fase 2: Implementación y Pilotos &lt;span class="text-lg font-normal text-gray-400"&gt;(Meses 4-9)&lt;/span&gt;&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="mt-2"&gt;Lanzamiento de rebranding, implementación de CRM, inicio de proyectos piloto.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Fase 3 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="mb-10 ml-8 fade-in fade-in-delay-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute -left-4 mt-1.5 w-8 h-8 bg-blue-500 rounded-full border-4 border-gray-900"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-2xl font-bold text-blue-300"&gt;Fase 3: Consolidación y Crecimiento &lt;span class="text-lg font-normal text-gray-400"&gt;(Meses 10-18)&lt;/span&gt;&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="mt-2"&gt;Expansión comercial, obtención de certificaciones, optimización con IA.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Fase 4 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="ml-8 fade-in fade-in-delay-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute -left-4 mt-1.5 w-8 h-8 bg-blue-500 rounded-full border-4 border-gray-900"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-2xl font-bold text-blue-300"&gt;Fase 4: Liderazgo e Innovación &lt;span class="text-lg font-normal text-gray-400"&gt;(Mes 19+)&lt;/span&gt;&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="mt-2"&gt;Posicionamiento como referente, innovación continua (BIM, IoT).&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Diapositiva 10: KPIs --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section class="slide items-center justify-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="slide-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl md:text-5xl font-bold text-center mb-12 fade-in"&gt;Indicadores Clave de Éxito (KPIs)&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid md:grid-cols-3 gap-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-gray-800 p-6 rounded-lg shadow-lg fade-in fade-in-delay-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-xl font-bold text-blue-300 mb-3"&gt;Financieros&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="list-disc list-inside space-y-1 text-gray-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;% de Ingresos de Obra Privada&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Margen de Utilidad por proyecto&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;ROI de la reestructuración&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-gray-800 p-6 rounded-lg shadow-lg fade-in fade-in-delay-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-xl font-bold text-green-300 mb-3"&gt;Comerciales&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="list-disc list-inside space-y-1 text-gray-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;# de proyectos adjudicados&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Tasa de conversión&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Valor del pipeline de ventas&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-gray-800 p-6 rounded-lg shadow-lg fade-in fade-in-delay-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-xl font-bold text-yellow-300 mb-3"&gt;Operativos y Sustentabilidad&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="list-disc list-inside space-y-1 text-gray-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Reducción en tiempos admin.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;% de proyectos con materiales eco&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;Nivel de satisfacción del cliente (NPS)&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Diapositiva 11: Próximos Pasos --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section class="slide items-center justify-center text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="slide-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl md:text-5xl font-bold mb-12 fade-in"&gt;Próximos Pasos&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="text-left max-w-2xl mx-auto space-y-4 text-xl"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-gray-800 p-4 rounded-lg flex items-center gap-4 fade-in fade-in-delay-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-blue-400 font-bold text-3xl"&gt;1.&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;&lt;strong&gt;Sesión de Trabajo:&lt;/strong&gt; Discutir, refinar y aprobar este plan estratégico.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-gray-800 p-4 rounded-lg flex items-center gap-4 fade-in fade-in-delay-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-blue-400 font-bold text-3xl"&gt;2.&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;&lt;strong&gt;Asignación de Presupuesto:&lt;/strong&gt; Definir el presupuesto para las iniciativas de la Fase 1.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-gray-800 p-4 rounded-lg flex items-center gap-4 fade-in fade-in-delay-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-blue-400 font-bold text-3xl"&gt;3.&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;&lt;strong&gt;Nombramiento del Comité de Transformación:&lt;/strong&gt; Designar a los responsables.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="mt-16 text-2xl md:text-3xl font-bold italic fade-in fade-in-delay-4"&gt;Juntos, construiremos una empresa más fuerte, rentable y responsable con el futuro.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Controles de Navegación --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="fixed bottom-0 left-0 right-0 p-4 z-20"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-md mx-auto flex items-center justify-between bg-gray-800/50 backdrop-blur-sm p-2 rounded-full"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button id="prevBtn" class="p-3 rounded-full hover:bg-blue-500 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /&gt;&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="slide-indicator" class="text-sm"&gt;1 / 11&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button id="nextBtn" class="p-3 rounded-full hover:bg-blue-500 transition-colors"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /&gt;&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Lógica de la presentación</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.addEventListener('DOMContentLoaded', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const slides = document.querySelectorAll('.slide');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const prevBtn = document.getElementById('prevBtn');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const nextBtn = document.getElementById('nextBtn');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const slideIndicator = document.getElementById('slide-indicator');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let currentSlide = 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const totalSlides = slides.length;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>function showSlide(index) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Ocultar la diapositiva actual</p>
+<p class="p1"><span class="Apple-converted-space">                </span>slides[currentSlide].classList.remove('active');</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Actualizar el índice</p>
+<p class="p1"><span class="Apple-converted-space">                </span>currentSlide = index;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Mostrar la nueva diapositiva</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const newSlide = slides[currentSlide];</p>
+<p class="p1"><span class="Apple-converted-space">                </span>newSlide.classList.add('active');</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Re-aplicar animaciones de entrada a los elementos</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const animatedElements = newSlide.querySelectorAll('.fade-in');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>animatedElements.forEach(el =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>el.style.animation = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>el.offsetHeight; // Truco para forzar el reflow</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>el.style.animation = '';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p2"><br></p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Actualizar indicador y botones</p>
+<p class="p1"><span class="Apple-converted-space">                </span>slideIndicator.textContent = `${currentSlide + 1} / ${totalSlides}`;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>prevBtn.disabled = currentSlide === 0;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>nextBtn.disabled = currentSlide === totalSlides - 1;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>function next() {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (currentSlide &lt; totalSlides - 1) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>showSlide(currentSlide + 1);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>function prev() {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (currentSlide &gt; 0) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>showSlide(currentSlide - 1);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Event Listeners</p>
+<p class="p1"><span class="Apple-converted-space">            </span>nextBtn.addEventListener('click', next);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>prevBtn.addEventListener('click', prev);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Navegación con teclado</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.addEventListener('keydown', (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (e.key === 'ArrowRight') {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>next();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>} else if (e.key === 'ArrowLeft') {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>prev();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Inicializar la primera diapositiva</p>
+<p class="p1"><span class="Apple-converted-space">            </span>showSlide(0);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
